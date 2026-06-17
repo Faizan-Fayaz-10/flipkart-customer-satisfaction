@@ -54,9 +54,7 @@ The project successfully identifies important factors affecting customer satisfa
 
 ## 👤 Author
 
-**Name**: ALVIRA PARVEEN  
-🔗 [LinkedIn](https://www.linkedin.com/in/alvira-parveen-78022536b)  
-🌐 [GitHub](https://github.com/Alvira-Parveen)
+**Name**: Faizan Fayaz
 
 ---
 
